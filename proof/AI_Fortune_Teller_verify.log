@@ -1,0 +1,15 @@
+PASS: app entry point @main WindowGroup
+PASS: dark purple gradient background
+PASS: magic ball with radial gradient
+PASS: animated pulse, shadow and sparkle
+PASS: prediction text with opacity+scale transition
+PASS: empty text before first prediction
+PASS: four horizontal language choices
+PASS: magic gradient button with wand icon
+PASS: required @State properties
+PASS: async Gemini call with URLSession
+PASS: Codable response model
+PASS: language-specific funny prompt
+PASS: key externalized, not hardcoded
+PASS: no Gemini key literal in source
+14/14 checks passed

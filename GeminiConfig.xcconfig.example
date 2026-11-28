@@ -1,0 +1,3 @@
+// Copy to GeminiConfig.xcconfig and set this build setting to your own key.
+// Do not commit the filled-in file.
+GEMINI_API_KEY = YOUR_GEMINI_API_KEY
